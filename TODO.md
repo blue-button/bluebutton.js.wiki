@@ -12,7 +12,7 @@
 * Creator of the document (provider, organization)
 * Document timespan (earliest item, latest item)
 * Encounters need a start and end date (especially inpatient encounters)
-* Allergy and Immunization "given", "not given" status. See [14](https://github.com/blue-button/bluebutton.js/issues/14) and [#7](https://github.com/blue-button/bluebutton.js/issues/7)
+* Allergy and Immunization "given", "not given" status. See [#14](https://github.com/blue-button/bluebutton.js/issues/14) and [#7](https://github.com/blue-button/bluebutton.js/issues/7)
 * Review sample CCDAs from EMERGE: http://onc-emerge.org/
 
 ## Known Issues
